@@ -1,0 +1,54 @@
+{
+  "expo": {
+    "name": "Quorum",
+    "slug": "quorum",
+    "scheme": "quorum",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": false,
+      "bundleIdentifier": "app.quorum.mobile"
+    },
+    "android": {
+      "package": "app.quorum.mobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#18181B",
+        "foregroundImage": "./assets/android-icon-foreground.png",
+        "backgroundImage": "./assets/android-icon-background.png",
+        "monochromeImage": "./assets/android-icon-monochrome.png"
+      },
+      "permissions": [
+        "CAMERA",
+        "RECORD_AUDIO",
+        "USE_BIOMETRIC",
+        "POST_NOTIFICATIONS"
+      ],
+      "predictiveBackGestureEnabled": false
+    },
+    "plugins": [
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Unlock Quorum with Face ID."
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Quorum uses the camera to scan team QR codes."
+        }
+      ],
+      [
+        "expo-speech-recognition",
+        {
+          "microphonePermission": "Quorum uses the microphone so you can speak your goal to the concierge.",
+          "speechRecognitionPermission": "Quorum turns your speech into text for the concierge."
+        }
+      ],
+      "expo-notifications"
+    ]
+  }
+}
